@@ -1,0 +1,68 @@
+export const expensesData = [
+  {
+    id: "MT001",
+    txn: "RCV0000010",
+    expense_account:
+      "Bazaar - Potatoes (আলু), Onions (পেঁয়াজ), Garlic (রসুন), Tomatoes (টমেটো), Cabbage (বাঁধাকপি), Papayas (পেঁপে)",
+    amount: "500",
+    date: "19 Dec, 2024",
+    paid_through: "bKash",
+  },
+  {
+    id: "MT002",
+    txn: "RCV0000011",
+    expense_account: "WiFi Bill",
+    amount: "500",
+    date: "19 Dec, 2024",
+    paid_through: "bKash",
+  },
+  {
+    id: "MT003",
+    txn: "RCV0000012",
+    expense_account: "Electricity Bill",
+    amount: "2,000",
+    date: "18 Dec, 2024",
+    paid_through: "Bank Transfer",
+  },
+  {
+    id: "MT004",
+    txn: "RCV0000013",
+    expense_account:
+      "Bazaar - Rice (চাল), Lentils (ডাল), Oil (তেল), Salt (লবণ), Spices (মসলা)",
+    amount: "1,200",
+    date: "17 Dec, 2024",
+    paid_through: "Petty Cash",
+  },
+  {
+    id: "MT005",
+    txn: "RCV0000014",
+    expense_account: "House Rent",
+    amount: "20,000",
+    date: "16 Dec, 2024",
+    paid_through: "Bank Transfer",
+  },
+  {
+    id: "MT006",
+    txn: "RCV0000015",
+    expense_account: "Groceries",
+    amount: "3,000",
+    date: "15 Dec, 2024",
+    paid_through: "bKash",
+  },
+  {
+    id: "MT007",
+    txn: "RCV0000016",
+    expense_account: "Office Supplies - Notebooks, Pens, Files",
+    amount: "800",
+    date: "14 Dec, 2024",
+    paid_through: "Petty Cash",
+  },
+  {
+    id: "MT008",
+    txn: "RCV0000017",
+    expense_account: "Transportation - Fuel and Maintenance",
+    amount: "4,500",
+    date: "13 Dec, 2024",
+    paid_through: "Bank Transfer",
+  },
+];

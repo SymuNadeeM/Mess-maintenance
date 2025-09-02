@@ -1,0 +1,42 @@
+export const memberPaymentData = [
+  {
+    id: "MT001",
+    txn: "RCV0000004",
+    amount: "700",
+    date: "19 Dec, 2024",
+    payMode: "Cash",
+    depositedTo: "Bazaar",
+  },
+  {
+    id: "MT002",
+    txn: "RCV0000002",
+    amount: "900",
+    date: "19 Dec, 2024",
+    payMode: "Cash",
+    depositedTo: "Resident Fee",
+  },
+  {
+    id: "MT003",
+    txn: "RCV0000006",
+    amount: "1500",
+    date: "19 Dec, 2024",
+    payMode: "bKash",
+    depositedTo: "Resident Fee",
+  },
+  {
+    id: "MT004",
+    txn: "RCV0000008",
+    amount: "1800",
+    date: "19 Dec, 2024",
+    payMode: "Cash",
+    depositedTo: "Resident Fee",
+  },
+  {
+    id: "MT005",
+    txn: "RCV0000007",
+    amount: "1000",
+    date: "19 Dec, 2024",
+    payMode: "bKash",
+    depositedTo: "Resident Fee",
+  },
+];
